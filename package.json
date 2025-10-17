@@ -1,0 +1,31 @@
+{
+  "name": "whisper.js",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch ./src/index.ts",
+    "deployCommands": "tsx ./src/deploy-commands.ts",
+    "checkSyntax": "tsc --noEmit",
+    "build": "tsc",
+    "prod": "node .",
+    "genHexKeys": "tsx ./src/genHexKeys.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "better-sqlite3": "^12.1.1",
+    "discord.js": "^14.20.0",
+    "dotenv": "^16.5.0",
+    "mime": "^4.0.7",
+    "quick.db": "^9.1.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.32",
+    "prettier": "^3.5.3",
+    "tsx": "^4.20.3",
+    "typescript": "^5.8.3"
+  }
+}
